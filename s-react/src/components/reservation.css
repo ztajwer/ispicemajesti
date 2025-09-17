@@ -1,0 +1,226 @@
+body{
+  margin: 0;
+  background-color: #1a0f0f; /* dark spicy base */
+  background-image: 
+    radial-gradient(2px 2px at 20px 30px, #ff914d, transparent),
+    radial-gradient(2px 2px at 40px 70px, #ffd700, transparent),
+    radial-gradient(2px 2px at 200px 150px, #ff4d4d, transparent),
+    radial-gradient(2px 2px at 300px 250px, #ffa500, transparent),
+    radial-gradient(2px 2px at 400px 100px, #ff6347, transparent),
+    radial-gradient(2px 2px at 700px 200px, #ffdd99, transparent);
+  background-size: 800px 600px;
+  animation: starsMove 60s linear infinite;
+  color: #fef3c7;
+}
+/* Hero */
+.reserve-hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 6rem 2rem;
+  background: rgba(0,0,0,0.6);
+}
+.reserve-hero h1 {
+  font-size: 4rem;
+  background: linear-gradient(90deg, gold, crimson);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.reserve-hero p {
+  font-size: 1.5rem;
+  margin-top: 1rem;
+}
+
+/* Why Reserve */
+.why-reserve {
+  padding: 5rem 2rem;
+}
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+.feature {
+  background: rgba(255,255,255,0.05);
+  padding: 2rem;
+  border-radius: 12px;
+  width: 280px;
+  transition: 0.3s;
+}
+.feature:hover {
+  background: rgba(255,215,0,0.2);
+}
+
+/* Form */
+.reservation-form {
+  padding: 5rem 2rem;
+  background: rgba(0,0,0,0.6);
+  border-radius: 15px;
+  max-width: 700px;
+  margin: auto;
+}
+.reservation-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.reservation-form input, 
+.reservation-form select, 
+.reservation-form textarea {
+  padding: 1rem;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+}
+.reservation-form button {
+  background: linear-gradient(90deg, crimson, gold);
+  padding: 1rem;
+  border: none;
+  border-radius: 50px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.reservation-form button:hover {
+  transform: scale(1.05);
+}
+
+/* Testimonials */
+.reserve-testimonials {
+  padding: 5rem 2rem;
+}
+.testimonials {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+.testimonial {
+  background: rgba(0,0,0,0.6);
+  padding: 2rem;
+  border-radius: 12px;
+  max-width: 300px;
+}
+
+/* Popup */
+.popup {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.8);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+.popup-content {
+  background: #222;
+  padding: 2rem;
+  border-radius: 15px;
+  text-align: center;
+  max-width: 500px;
+  box-shadow: 0 0 20px gold;
+}
+.popup-content button {
+  margin-top: 1rem;
+  padding: 0.7rem 2rem;
+  border: none;
+  border-radius: 30px;
+  background: crimson;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.popup-content button:hover {
+  background: gold;
+  color: #000;
+}
+
+
+
+
+
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Nunito', sans-serif;
+}
+body{
+     background-image: url(../assests/bg.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* Animations */
+@keyframes slideUp {
+    from {
+        transform: translateY(40px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes shake {
+    0% {
+        transform: rotate(-1deg) scale(1.02);
+    }
+    100% {
+        transform: rotate(1deg) scale(1.04);
+    }
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(../assests/bg.png); /* fixed path spelling */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: black;
+    height: 80px;
+    width: 100%;
+    flex-direction: column;
+}
+
+.links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 30px;
+    margin-top: 0;
+    background-color: rgba(84, 1, 1, 0.877);
+    width: 100%;
+}
+
+.anchor {
+    color: #dd864d;
+    text-decoration: none;
+    position: relative;
+    display: inline-block;
+    transition: color 0.3s ease;
+}
+
+.anchor:hover {
+    color: #a06238;
+    text-decoration: overline;
+}
+
+.logo {
+    height: 80px;
+    width: 70px;
+    margin-bottom: 6px;
+    margin-top: 6px;
+}

@@ -1,0 +1,248 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Nunito', sans-serif;
+}
+
+body{
+  margin: 0;
+  background-color: #1a0f0f; /* dark spicy base */
+  background-image: 
+    radial-gradient(2px 2px at 20px 30px, #ff914d, transparent),
+    radial-gradient(2px 2px at 40px 70px, #ffd700, transparent),
+    radial-gradient(2px 2px at 200px 150px, #ff4d4d, transparent),
+    radial-gradient(2px 2px at 300px 250px, #ffa500, transparent),
+    radial-gradient(2px 2px at 400px 100px, #ff6347, transparent),
+    radial-gradient(2px 2px at 700px 200px, #ffdd99, transparent);
+  background-size: 800px 600px;
+  color: #fef3c7;
+}
+
+/* Animations */
+@keyframes slideUp {
+    from {
+        transform: translateY(40px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes shake {
+    0% {
+        transform: rotate(-1deg) scale(1.02);
+    }
+    100% {
+        transform: rotate(1deg) scale(1.04);
+    }
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(../assests/bg.png); /* fixed path spelling */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: black;
+    height: 80px;
+    width: 100%;
+    flex-direction: column;
+}
+
+.links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 30px;
+    margin-top: 0;
+    background-color: rgba(84, 1, 1, 0.877);
+    width: 100%;
+}
+
+.anchor {
+    color: #dd864d;
+    text-decoration: none;
+    position: relative;
+    display: inline-block;
+    transition: color 0.3s ease;
+}
+
+.anchor:hover {
+    color: #a06238;
+    text-decoration: overline;
+}
+
+.logo {
+    height: 80px;
+    width: 70px;
+    margin-bottom: 6px;
+    margin-top: 6px;
+}
+
+/* Sticky Navbar */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.6);
+}
+/* ----------------- Responsive Navbar ----------------- */
+.hamburger {
+  display: none;
+  font-size: 32px;
+  color: #dd864d;
+  cursor: pointer;
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  z-index: 1001;
+}
+
+/* ----------------- Responsive Navbar ----------------- */
+.hamburger {
+  display: none;
+  font-size: 32px;
+  color: #dd864d;
+  cursor: pointer;
+  position: absolute;
+  right: 20px;
+  top: 24px;
+  z-index: 1001;
+}
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height: 70px;
+    position: relative;
+  }
+
+  .logo {
+    margin: 0 auto; /* center logo */
+    display: block;
+  }
+
+  .links {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    background-color: rgba(0, 0, 0, 0.95);
+    width: 100%;
+    padding: 20px 0;
+    position: absolute;
+    top: 70px; /* below logo/nav */
+    left: 0;
+    z-index: 1000;
+  }
+
+  .links.active {
+    display: flex;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  /* Menu buttons responsive */
+  .menu {
+    gap: 15px;
+  }
+
+  .menu a {
+    width: 80%;
+    text-align: center;
+    padding: 12px 0;
+    font-size: 1rem;
+  }
+}
+
+
+/* Sticky Navbar */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.6);
+}
+/* ----------------- Responsive Navbar ----------------- */
+.hamburger {
+  display: none;
+  font-size: 32px;
+  color: #dd864d;
+  cursor: pointer;
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  z-index: 1001;
+}
+
+/* ----------------- Responsive Navbar ----------------- */
+.hamburger {
+  display: none;
+  font-size: 32px;
+  color: #dd864d;
+  cursor: pointer;
+  position: absolute;
+  right: 20px;
+  top: 24px;
+  z-index: 1001;
+}
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height: 70px;
+    position: relative;
+  }
+
+  .logo {
+    margin: 0 auto; /* center logo */
+    display: block;
+  }
+
+  .links {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    background-color: rgba(0, 0, 0, 0.95);
+    width: 100%;
+    padding: 20px 0;
+    position: absolute;
+    top: 70px; /* below logo/nav */
+    left: 0;
+    z-index: 1000;
+  }
+
+  .links.active {
+    display: flex;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  /* Menu buttons responsive */
+  .menu {
+    gap: 15px;
+  }
+
+  .menu a {
+    width: 80%;
+    text-align: center;
+    padding: 12px 0;
+    font-size: 1rem;
+  }
+}
